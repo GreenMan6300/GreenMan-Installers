@@ -1,0 +1,4 @@
+To run Roblox.exe you need to install vcredist_x64.exe
+(and/or vcredist_x86).
+You can install this from:
+https://www.microsoft.com/en-us/download/details.aspx?id=26347

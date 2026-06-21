@@ -1,0 +1,3 @@
+I have removed the inno scripts as the installers was made whit inno setup Compiler now the reason i removed them is that how i made the installers was the files was in different directories as yes does that matter? idk but you do atleast get some images i used.
+Idk just go and have fun!
+-GreenMan6300
